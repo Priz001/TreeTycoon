@@ -40,7 +40,17 @@
         server-specific features.</li>
     <li>Commands Usage: We collect the commands you use and the frequency of use to improve and enhance the user
         experience and to detect and prevent abusive behavior.</li>
+    <li>Username and command details: Our command log contains your user ID, username, the command name, the server, the channel and the time. It does not contain the text of your message.</li>
+    <li>Game data: We store your progress and activity in the game, such as your items, trades, raids and votes, so that the game can work.</li>
 </ul>
+<h2>Message Content</h2>
+<p>The bot can receive messages in the channels it has access to. It uses their text only for the purposes below:</p>
+<ul>
+    <li>Text commands: We check whether a message is a command for the bot. For some commands, we temporarily store the text of the command while it is running, to prevent duplicate commands and to fix stuck sessions. It is overwritten or cleared by later use of the bot. If a session gets stuck, its details, including the text of the command, may be sent to a private staff channel.</li>
+    <li>Chat Games: This feature is off by default. Members with the Manage Server permission can turn it on or off for chosen channels. While a round is running, messages in those channels are compared in memory with the hidden word. We do not save their text to our database or logs.</li>
+</ul>
+<h2>Chat Games Data</h2>
+<p>For Chat Games we store the server ID, the IDs of the channels where it is on, and the number of rewards each player won per day. The daily reward counts are deleted automatically after about 3 days. To decide when a round can start, the bot also keeps the user IDs and times of recent messages in those channels in memory, without their text.</p>
 <h2>How We Use Your Information</h2>
 <p>We use the information we collect from you to provide and improve the services of our Discord bot. Specifically, we
     use your information for the following purposes:</p>
@@ -65,6 +75,8 @@
 <p>We may use third-party services to provide certain features of our Discord bot. These third-party services may
     collect and use personal information in accordance with their own privacy policies. We are not responsible for the
     privacy practices of these third-party services.</p>
+<h2>Data Deletion</h2>
+<p>You can ask us to access or delete the data linked to your Discord account by contacting us in our <a href="https://discord.gg/abGjS8UbME">Support Server</a>. Deleting your data also deletes your game progress. We may keep limited information where it is needed to prevent abuse or required by law.</p>
 <h2>Changes to This Privacy Policy</h2>
 <p>We reserve the right to modify this privacy policy at any time. If we make material changes to this policy, we will
     notify you by posting an announcement in our <a href="https://discord.gg/abGjS8UbME">Support Server</a>.</p>
